@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags for Optimization -->
+    <meta name="description" content="Nidhi Kumari is a Digital Marketer, Brand Strategist, and Community Builder specializing in SEO, Social Media Optimization, Influencer Marketing, and AI-driven Market Research.">
+    <meta name="keywords" content="Nidhi Kumari, Digital Marketer, Brand Strategist, SEO Service, Content Strategy, Social Media Optimization, Influencer Marketing, AI Market Research, Ranchi">
+    <meta name="author" content="Nidhi Kumari">
+    
+    <title>Nidhi Kumari | Digital Marketer & Brand Strategist</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles & Optimization */
+        :root {
+            --primary-color: #0f172a; 
+            --accent-color: #0ea5e9; 
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --card-bg: #ffffff;
+            --section-alt: #f1f5f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--accent-color);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            padding-top: 80px;
+        }
+
+        .hero .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            color: #475569;
+        }
+
+        .hero-img-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero-img {
+            max-width: 100%;
+            width: 450px;
+            height: auto;
+            border-radius: 30px 100px 30px 100px; 
+            box-shadow: 15px 15px 0px var(--accent-color), 0 20px 40px rgba(0,0,0,0.1);
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: white;
+            border: 2px solid var(--accent-color);
+        }
+
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--accent-color);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            margin-left: 15px;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-creative-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            object-fit: cover;
+            height: 100%;
+            min-height: 400px;
+        }
+
+        .about-text {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .about-text blockquote {
+            font-style: italic;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 25px;
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+
+        /* Grid Layouts for Experience & Services */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--accent-color);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+        }
+
+        .card h4 {
+            font-size: 1rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .card ul {
+            list-style-type: none;
+            flex-grow: 1;
+        }
+
+        .card ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .card ul li::before {
+            content: '✓';
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .info-tag {
+            display: inline-block;
+            background: #f0f9ff;
+            color: #0369a1;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            border: 1px dashed var(--accent-color);
+            width: fit-content;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .skill-tag {
+            background: var(--card-bg);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 500;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+        
+        .skill-tag.featured {
+            border: 2px solid var(--accent-color);
+            background: #f0f9ff;
+            color: #0369a1;
+        }
+
+        /* Contact */
+        .contact-section {
+            text-align: center;
+            background: var(--primary-color);
+            color: white;
+            padding: 80px 0;
+        }
+
+        .contact-section h2 {
+            color: white;
+        }
+
+        .contact-links {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .contact-links a {
+            color: white;
+            border: 1px solid white;
+            padding: 10px 25px;
+            border-radius: 30px;
+        }
+
+        .contact-links a:hover {
+            background: white;
+            color: var(--primary-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0b1120;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero .container {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 40px;
+            }
+            .hero-img {
+                width: 300px;
+                margin-bottom: 30px;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-creative-img {
+                min-height: 250px;
+            }
+            .btn-secondary {
+                margin-left: 0;
+                margin-top: 15px;
+                display: block;
+                width: fit-content;
+                margin: 15px auto 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+            .contact-links { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">Nidhi Kumari.</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1>Brand Strategist & Digital Growth Expert.</h1>
+                <p>Hi, I’m Nidhi Kumari. A Digital Marketer, Brand Strategist, and Community Builder dedicated to transforming innovative ideas into impactful digital experiences using AI and data-driven insights.</p>
+                <div>
+                    <a href="#services" class="btn btn-primary">View My Services</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+                </div>
+            </div>
+            
+            <div class="hero-img-container">
+                <img src="C:\Users\NIDHI KUMARI\Downloads\NIDHI KUMARI (1).png" alt="Nidhi Kumari - Brand Strategist" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Who I Am</h2>
+            
+            <div class="about-grid">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Teamwork and Strategy" class="about-creative-img">
+                
+                <div class="about-text">
+                    <p>Hi, I’m Nidhi Kumari, currently pursuing a Bachelor of Computer Applications (BCA) at Sarala Birla University, Ranchi. I am deeply passionate about digital marketing, branding, community building, event planning, and startup growth.</p>
+                    <p>My professional journey began as an Enterprise Outreach Intern at AllSwift Solutions Pvt. Ltd. (ASPL), which laid the foundation for my understanding of strategic relationships. I expanded this expertise as the Chief Community Officer (CCO) at AllSwift Global Developer Group.</p>
+                    <p>As an active member of Google Developer Group (GDG) Ranchi and the Vice President of the Marketing Club at my university, I have successfully executed marketing campaigns and built professional communities. I also thrive in on-ground environments, having organized Techparagti, my university's biggest tech fest.</p>
+                    <p>Currently, I am a Digital Marketer at <strong>Yuga Yatra Retail (OPC) pvt. ltd.</strong> and actively contribute to the Sutransh brand. As a <strong>Brand Strategist</strong>, I specialize in analyzing market trends using AI, executing branding initiatives, and building a compelling digital presence through storytelling and heavy research analytics.</p>
+                    <blockquote>"I believe that successful brands and communities are built through a combination of creativity, data-driven research, and consistent execution."</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="background-color: var(--section-alt);">
+        <div class="container">
+            <h2 class="section-title">Services & Expertise</h2>
+            <div class="card-grid">
+                
+                <div class="card">
+                    <h3>SEO & Content Strategy</h3>
+                    <ul>
+                        <li><strong>Beginner SEO Optimization:</strong> Perfect for new websites and startups looking to rank on Google.</li>
+                        <li><strong>Writing Blog Content Strategy:</strong> Crafting high-converting, keyword-rich content plans tailored to your target audience.</li>
+                        <li>On-page and Off-page SEO execution.</li>
+                    </ul>
+                    <div class="info-tag">For more info, DM me</div>
+                </div>
+
+                <div class="card">
+                    <h3>Social Media & Influencer Marketing</h3>
+                    <ul>
+                        <li><strong>Social Media Optimization (SMO):</strong> Revamping and optimizing your profiles for maximum reach and conversion.</li>
+                        <li><strong>Building a Social Presence:</strong> Step-by-step blueprints on how to build and scale your brand's social presence from scratch.</li>
+                        <li><strong>Influencer Marketing:</strong> Identifying and collaborating with industry creators to amplify brand visibility.</li>
+                    </ul>
+                    <div class="info-tag">For more info, DM me</div>
+                </div>
+
+                <div class="card">
+                    <h3>Brand Strategy & AI Market Research</h3>
+                    <ul>
+                        <li><strong>Brand Strategist Consulting:</strong> Developing clear, long-term brand identities and market positioning.</li>
+                        <li><strong>Market Research Using AI:</strong> Leveraging advanced AI tools to gather competitor insights and consumer behavior.</li>
+                        <li><strong>Research Paper Analytics:</strong> Reading, analyzing, and extracting actionable business intelligence from complex industry research papers.</li>
+                    </ul>
+                    <div class="info-tag">For more info, DM me</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Journey</h2>
+            <div class="card-grid">
+                
+                <div class="card">
+                    <h3>Digital Marketer</h3>
+                    <h4>Yuga Yatra Retail (OPC) pvt. ltd.</h4>
+                    <ul>
+                        <li>Managing diverse social media and digital marketing initiatives.</li>
+                        <li>Supporting content planning and driving brand visibility.</li>
+                        <li>Contributing to audience engagement and sustainable growth strategies.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Chief Community Officer (CCO)</h3>
+                    <h4>AllSwift Global Developer Group</h4>
+                    <ul>
+                        <li>Leading high-impact community engagement and collaboration programs.</li>
+                        <li>Bridging the gap between students, developers, and professionals.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Enterprise Outreach Intern</h3>
+                    <h4>AllSwift Solutions Pvt. Ltd. (ASPL)</h4>
+                    <ul>
+                        <li>Assisted in targeted outreach, strategic partnerships, and corporate communication.</li>
+                        <li>Gained practical exposure to business development and professional networking.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Event Organizer</h3>
+                    <h4>Techparagti (Sarala Birla University)</h4>
+                    <ul>
+                        <li>Spearheaded the organization of the university’s premier tech festival.</li>
+                        <li>Managed end-to-end planning, team coordination, and live event execution.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Brand Strategist & Marketer</h3>
+                    <h4>Sutransh</h4>
+                    <ul>
+                        <li>Managing social media presence and developing comprehensive marketing strategies.</li>
+                        <li>Producing cinematic visual content to explore collaboration opportunities.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Event Contributor & Member</h3>
+                    <h4>Google Developer Group (GDG) Ranchi</h4>
+                    <ul>
+                        <li>Participated in planning and organizing multiple large-scale GDG events.</li>
+                        <li>Collaborated with professionals to create impactful tech experiences.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background-color: var(--section-alt);">
+        <div class="container">
+            <h2 class="section-title">Skills & Toolkit</h2>
+            <div class="skills-container">
+                <span class="skill-tag featured">AI-Driven Market Research</span>
+                <span class="skill-tag featured">Research Paper Analysis & Analytics</span>
+                <span class="skill-tag featured">Brand Strategist</span>
+                <span class="skill-tag">Digital Marketing Strategy</span>
+                <span class="skill-tag">Beginner SEO Optimization</span>
+                <span class="skill-tag">Blog Content Strategy</span>
+                <span class="skill-tag">Social Media Optimization (SMO)</span>
+                <span class="skill-tag">Influencer Marketing</span>
+                <span class="skill-tag">Building Social Presence</span>
+                <span class="skill-tag">Event Management</span>
+                <span class="skill-tag">Community Building</span>
+                <span class="skill-tag">Outreach & Sponsorships</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Let's Create Something Impactful Together</h2>
+            <p style="margin-top: 20px; font-size: 1.1rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Whether you need a beginner SEO strategy, deep AI market research, or an influencer marketing campaign, I'd love to collaborate and scale your brand.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:kumarinidhi1032007@gmail.com">kumarinidhi1032007@gmail.com</a>
+                <a href="#" target="_blank">LinkedIn Profile</a>
+                <a href="#" target="_blank">Instagram: @nidhi.official10</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Nidhi Kumari. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
